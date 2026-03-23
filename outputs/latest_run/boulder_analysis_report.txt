@@ -1,0 +1,68 @@
+BOULDER POLYGON ANALYSIS REPORT
+============================================================
+
+INPUT
+------------------------------------------------------------
+Input dataset: /Users/ivan/Desktop/boulder_tool/data/input/Test_Manually_Picked_Boulders.shp
+Feature count: 55
+CRS: EPSG:25884
+
+PARAMETERS
+------------------------------------------------------------
+Neighbor distance threshold: 1.0 meters
+Output format: gpkg
+
+METRIC SUMMARY
+------------------------------------------------------------
+Area (m²):
+  Min:  0.036
+  Max:  2.566
+  Mean: 0.350
+  Median: 0.173
+
+Perimeter (m):
+  Min:  0.773
+  Max:  6.425
+  Mean: 1.929
+  Median: 1.561
+
+Compactness:
+  Min:  0.718
+  Max:  0.944
+  Mean: 0.855
+  Median: 0.869
+
+Nearest-neighbor distance (m):
+  Min:  0.014
+  Max:  1.683
+  Mean: 0.365
+  Median: 0.145
+
+Neighbor count:
+  Min:  0.000
+  Max:  9.000
+  Mean: 2.400
+  Median: 2.000
+
+QUALITY CONTROL SUMMARY
+------------------------------------------------------------
+Invalid geometries: 2
+Empty geometries: 0
+Overlapping polygons: 0
+Area outliers: 4
+Nearest-neighbor outliers: 4
+
+FEATURES WITH QC ISSUES
+------------------------------------------------------------
+BLD_001: invalid_geom; area_outlier
+BLD_009: area_outlier
+BLD_018: area_outlier
+BLD_023: nn_outlier
+BLD_024: area_outlier
+BLD_032: nn_outlier
+BLD_033: nn_outlier
+BLD_046: invalid_geom; nn_outlier
+
+OUTPUT
+------------------------------------------------------------
+Exported dataset: /Users/ivan/Desktop/boulder_tool/outputs/latest_run/boulder_analysis.gpkg

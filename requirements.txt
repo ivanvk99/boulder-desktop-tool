@@ -1,0 +1,15 @@
+# Core data stack
+numpy>=1.24
+pandas>=2.0
+
+# Spatial stack
+shapely>=2.0
+pyproj>=3.5
+pyogrio>=0.12
+geopandas>=1.1
+
+# Desktop GUI
+PySide6>=6.6
+
+# Testing
+pytest>=8.0
